@@ -49,23 +49,32 @@
 
             //Console.WriteLine(Point.calculateDistance(p1, p2)); 
             #endregion
+            #region EX03
+            //Person2 person = new Person2(3);
 
-            Person2 person = new Person2(3);
+            //for (int i = 0; i < person.Size; i++)
+            //{
+            //    Console.WriteLine("Enter Name: ");
+            //    string name = Console.ReadLine();
 
-            for (int i = 0; i < person.Size; i++)
-            {
-                Console.WriteLine("Enter Name: ");
-                string name = Console.ReadLine();
+            //    Console.WriteLine("Enter Age: ");
+            //    int age = int.Parse(Console.ReadLine());
+            //    person.Add(i, name, age);
+            //}
 
-                Console.WriteLine("Enter Age: ");
-                int age = int.Parse(Console.ReadLine());
-                person.Add(i, name, age);
-            }
+            //for (int i = 0; i < person.Size; i++)
+            //{
+            //    Console.WriteLine(person[i]);
+            //} 
+            #endregion
+            Rectangle r1 = new Rectangle();
+            r1.Length = 6;
+            r1.Width = 4;
+         
+           r1.Displayinfo();
 
-            for (int i = 0; i < person.Size; i++)
-            {
-                Console.WriteLine(person[i]);
-            }
+
+
         }
     }
 }
